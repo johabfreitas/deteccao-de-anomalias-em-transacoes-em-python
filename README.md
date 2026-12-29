@@ -81,4 +81,4 @@ Além de seguir todo o pipeline proposto no desafio, implementei as seguintes me
 3. Os dados serão baixados automaticamente da URL oficial e todas as métricas, curvas e gráficos serão reproduzidos.
 
 ## Desenvolvido por:
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/johabfreitas/)
+[Johab Freitas](https://linkedin.com/in/johabfreitas/)
