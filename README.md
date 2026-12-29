@@ -57,7 +57,7 @@ Por padrão, classificadores atribuem a classe `1` apenas quando a probabilidade
 * O **F1-Score** melhorou de **`0.75` para `0.77`**.
 
 ### O que o SHAP mostrou
-Para abrir a "caixa-preta" do **XGBoost**, utilizamos o **SHAP (SHapley Additive exPlanations)** focado nas transações de fraude do conjunto de teste:
+Para abrir a "caixa-preta" do **XGBoost**, foi utilizado o **SHAP (SHapley Additive exPlanations)** focado nas transações de fraude do conjunto de teste:
 * Em vez de depender apenas da importância global (`feature_importances_`), o SHAP permitiu visualizar exatamente quais variáveis PCA (como `V14`, `V17`, `V12`, `V10`, `V4`, entre outras) e em qual direção (positiva ou negativa) mais pesaram para empurrar uma transação para a classificação de fraude.
 * Os gráficos `shap.plots.bar` (visão global) e `shap.plots.waterfall` (explicação individual por transação) tornam o modelo auditável para times de risco e negócio.
 
